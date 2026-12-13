@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Vka6AJldEfGYj60SJT-BmQ" name="blockchain" dataPackage="_VkbhEJldEfGYj60SJT-BmQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/Safa/Downloads/blockchain.csv" Format="WINDOWS" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_VkbhEJldEfGYj60SJT-BmQ" name="default" dataManager="_Vka6AJldEfGYj60SJT-BmQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_VkbhEZldEfGYj60SJT-BmQ" id="_LxMscJldEfGYj60SJT-BmQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhEpldEfGYj60SJT-BmQ" label="transaction_id" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhE5ldEfGYj60SJT-BmQ" label="block_number" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhFJldEfGYj60SJT-BmQ" label="transaction_date" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhFZldEfGYj60SJT-BmQ" label="transaction_type" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhFpldEfGYj60SJT-BmQ" label="country" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhF5ldEfGYj60SJT-BmQ" label="region" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhGJldEfGYj60SJT-BmQ" label="cereal_type" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhGZldEfGYj60SJT-BmQ" label="producer_id" length="12" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhGpldEfGYj60SJT-BmQ" label="cooperative_id" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhG5ldEfGYj60SJT-BmQ" label="storage_id" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhHJldEfGYj60SJT-BmQ" label="quantity_kg" length="6" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhHZldEfGYj60SJT-BmQ" label="price_usd_per_ton" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhHpldEfGYj60SJT-BmQ" label="status" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhH5ldEfGYj60SJT-BmQ" label="smart_contract_id" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhIJldEfGYj60SJT-BmQ" label="validation_time_seconds" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhIZldEfGYj60SJT-BmQ" label="is_validated" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VkbhIpldEfGYj60SJT-BmQ" label="lot_id" length="12" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
